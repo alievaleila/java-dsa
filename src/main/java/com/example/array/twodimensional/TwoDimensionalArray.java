@@ -1,4 +1,4 @@
-package com.example.array.singledimension;
+package com.example.array.twodimensional;
 
 public class TwoDimensionalArray {
 
