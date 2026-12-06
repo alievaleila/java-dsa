@@ -1,4 +1,4 @@
-package com.example.linkedlist;
+package com.example.linkedlist.singly;
 
 public class Node {
     public int value;
