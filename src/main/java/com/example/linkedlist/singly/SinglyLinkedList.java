@@ -64,4 +64,28 @@ public class SinglyLinkedList {
         System.out.println("\n");
     }
 
+    //Search for a node
+
+    boolean searchNode(int nodeValue){
+        if(head!=null){
+            Node tempNode=head;
+            for (int i = 0; i < size; i++) {
+                if(tempNode.value==nodeValue){
+                    System.out.println("Found the node at location "+ i+"\n");
+                    return true;
+                }
+                tempNode=tempNode.next;
+            }
+        }
+        System.out.println("Node is not found in the linkedlist");
+        return false;
+    }
+
+    //Delete entire SinglyLinkedList
+
+    public void deleteSLL(){
+        head=null;
+        tail=null;
+        System.out.println("SinglyLinkedList deleted successfully. ");
+    }
 }
